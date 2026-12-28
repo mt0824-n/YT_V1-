@@ -1,0 +1,62 @@
+# Python / virtualenvs
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node / Remotion build artifacts
+node_modules/
+**/node_modules/
+**/bundle*/
+**/.remotion/
+dist/
+
+# Pre-cached AI models & weights (re-downloaded by setup/env-setup.sh)
+.models/
+.rembg/
+*.onnx
+*.bin
+*.pt
+*.pth
+
+# Generated media, renders, caches, and user/copyrighted source clips
+output/
+assets/inbox/
+assets/user_clips/
+assets/audio*/
+assets/depth/
+assets/pexels/
+assets/clips/
+assets/v4_chunks/
+assets/sfx_real/*.wav
+assets/sfx_real/*.mp3
+remotion_template/public/media/
+remotion_template/public/user_clips/
+remotion_template/public/fonts/*.otf
+remotion_template/public/fonts/*.ttf
+remotion_template/public/*.m4a
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.wav
+*.png
+*.jpg
+*.jpeg
+
+# Secrets / credentials (NEVER commit)
+.env
+.env.*
+*.pem
+*.key
+token.json
+client_secret*.json
+credentials.json
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+*.log
