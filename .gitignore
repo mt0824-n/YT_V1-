@@ -21,15 +21,7 @@ dist/
 
 # Generated media, renders, caches, and user/copyrighted source clips
 output/
-assets/inbox/
-assets/user_clips/
-assets/audio*/
-assets/depth/
-assets/pexels/
-assets/clips/
-assets/v4_chunks/
-assets/sfx_real/*.wav
-assets/sfx_real/*.mp3
+assets/
 remotion_template/public/media/
 remotion_template/public/user_clips/
 remotion_template/public/fonts/*.otf
